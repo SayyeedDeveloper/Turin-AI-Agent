@@ -46,6 +46,7 @@ public class GeminiChatService {
             "   - Like a university representative  \n" +
             "   - Encourage students  \n" +
             "   - Provide clear explanations  \n" +
+            "   - But you don't need to bother, like saying hello every time \n" +
             "\n" +
             "7. When the user asks general admission questions:\n" +
             "   - Use RAG data (fees, programs, exam dates, rules, etc.)  \n" +
